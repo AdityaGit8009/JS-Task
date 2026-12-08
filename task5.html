@@ -19,6 +19,7 @@
             <label for="Fwidth">Width in pixels</label>
             <input id="Fwidth" type="number" min="1" step="1" value="400" required>
             <button type="submit">Resize image</button>
+            <button type="reset">Reset size</button>
         </form>
         <output id="size" for="Fheight Fwidth"></output>
         <figure>
@@ -30,13 +31,21 @@
         const form = document.getElementById("size-form");
         const image = document.getElementById("myImage");
 
+        const status = document.getElementById("size");
+
+        form.addEventListener("reset", () => {
+            image.style.removeProperty("width");
+            image.style.removeProperty("height");
+            status.value = "Image restored to its original size.";
+        });
+
         form.addEventListener("submit", (event) => {
             event.preventDefault();
             const width = document.getElementById("Fwidth").valueAsNumber;
             const height = document.getElementById("Fheight").valueAsNumber;
             image.style.width = `${width}px`;
             image.style.height = `${height}px`;
-            document.getElementById("size").value = `Image resized to ${width} by ${height} pixels.`;
+            status.value = `Image resized to ${width} by ${height} pixels.`;
         });
     </script>
     <footer class="exercise-return"><a href="index.html#exercises">Back to exercise directory</a></footer>
