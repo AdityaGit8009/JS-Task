@@ -2,6 +2,8 @@
 
 Practice JavaScript in the browser with twenty small exercises covering events, forms, numbers, lists, and images. The home page also contains a student form. Submit a record, edit a field, then use **Copy submitted details** to see which values were saved. [Open the live exercise directory](https://adityagit8009.github.io/JS-Task/#exercises)
 
+[Open the live demo on Vercel](https://adityagit-javascript-exercises.vercel.app)
+
 ## Run locally
 
 Open `index.html` in a recent browser and use **Browse the 20 JavaScript exercises**. Every exercise has a link back to the directory. The HTML, JavaScript, styles, and images are included in the checkout.
